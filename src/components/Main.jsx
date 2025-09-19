@@ -30,8 +30,6 @@ const Main = () => {
   const handleInput = (e) => {
     const { value, name } = e.currentTarget;
 
-    console.log(e);
-
     setMeme((prevMeme) => ({
       ...prevMeme,
       [name]: value,
